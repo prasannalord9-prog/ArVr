@@ -1,0 +1,5 @@
+@import "tailwindcss";
+body {
+  background: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBUQEhIQFRUVEBUVFRAVFRUPFRUQFRUWFhUVFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGhAQGi0lHSUtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0rLS0tLS0tKy0tLSstLS0tLS0tLS0tLf/AABEIAKgBLAMBEQACEQEDEQH/…your big base64 string…') no-repeat center center fixed;
+  background-size: cover;
+}
